@@ -1,0 +1,8 @@
+{
+  "name": "scamcircle",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "next lint", "test": "node --test tests/security-intelligence.test.js tests/reliability.test.js tests/synthetic-fixtures.test.js" },
+  "dependencies": { "next": "14.2.31", "react": "18.3.1", "react-dom": "18.3.1", "lucide-react": "^0.468.0", "openai": "^4.77.0", "zod": "^3.24.1" },
+  "devDependencies": { "tailwindcss": "^3.4.17", "postcss": "^8.4.17", "autoprefixer": "^10.4.20", "eslint": "^8.57.1", "eslint-config-next": "14.2.31" }
+}
